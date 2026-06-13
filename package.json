@@ -1,0 +1,15 @@
+{
+  "name": "micrm-vibecoder",
+  "version": "1.0.0",
+  "description": "NexusCRM — Plataforma de gestión inteligente todo-en-uno",
+  "scripts": {
+    "start": "serve . -l $PORT",
+    "dev": "serve . -l 3000"
+  },
+  "dependencies": {
+    "serve": "^14.2.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
